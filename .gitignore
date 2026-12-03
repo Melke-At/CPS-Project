@@ -1,0 +1,20 @@
+# Build outputs
+Debug/
+Release/
+*.elf
+*.hex
+*.bin
+*.lss
+*.map
+*.srec
+*.eep
+*.o
+*.d
+
+# Microchip Studio / Visual Studio cache and user files
+.vs/
+*.atsuo
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
