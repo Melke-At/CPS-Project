@@ -1,7 +1,7 @@
 /*
- * RFID_Parking_Gate.c
+ * RFID_Car_Parking.c
  *
- * Created: 07/12/2026 19.18.06
+ * Created: 07/12/2026 23.18.28
  * Author : Käyttäjä
  */ 
 

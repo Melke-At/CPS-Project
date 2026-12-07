@@ -41,7 +41,7 @@
 					<Attribute>template</Attribute>
 					<Category>source</Category>
 					<Condition>C Exe</Condition>
-					<FileContentHash>vDT2O72rqM7EnQpJhE7yQw==</FileContentHash>
+					<FileContentHash>zGyL1GhuxfpsopzsDAWNcA==</FileContentHash>
 					<FileVersion></FileVersion>
 					<Name>templates/main.c</Name>
 					<SelectString>Main file (.c)</SelectString>

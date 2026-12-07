@@ -12,9 +12,9 @@
     <OutputFileName>$(MSBuildProjectName)</OutputFileName>
     <OutputFileExtension>.elf</OutputFileExtension>
     <OutputDirectory>$(MSBuildProjectDirectory)\$(Configuration)</OutputDirectory>
-    <AssemblyName>RFID_Parking_Gate</AssemblyName>
-    <Name>RFID_Parking_Gate</Name>
-    <RootNamespace>RFID_Parking_Gate</RootNamespace>
+    <AssemblyName>RFID_Car_Parking</AssemblyName>
+    <Name>RFID_Car_Parking</Name>
+    <RootNamespace>RFID_Car_Parking</RootNamespace>
     <ToolchainFlavour>Native</ToolchainFlavour>
     <KeepTimersRunning>true</KeepTimersRunning>
     <OverrideVtor>false</OverrideVtor>
@@ -120,53 +120,9 @@
     </ToolchainSettings>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Include="GPIO\gpio.c">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="GPIO\gpio.h">
-      <SubType>compile</SubType>
-    </Compile>
     <Compile Include="main.c">
       <SubType>compile</SubType>
     </Compile>
-    <Compile Include="PARKING\parking.c">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="PARKING\parking.h">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="RFID\rfid.c">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="RFID\rfid.h">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="SERVO\servo.c">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="SERVO\servo.h">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="SPI\spi.c">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="SPI\spi.h">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="ULTRASONIC\ultrasonic.c">
-      <SubType>compile</SubType>
-    </Compile>
-    <Compile Include="ULTRASONIC\ultrasonic.h">
-      <SubType>compile</SubType>
-    </Compile>
-  </ItemGroup>
-  <ItemGroup>
-    <Folder Include="GPIO" />
-    <Folder Include="PARKING" />
-    <Folder Include="RFID" />
-    <Folder Include="SPI" />
-    <Folder Include="ULTRASONIC" />
-    <Folder Include="SERVO" />
   </ItemGroup>
   <Import Project="$(AVRSTUDIO_EXE_PATH)\\Vs\\Compiler.targets" />
 </Project>
