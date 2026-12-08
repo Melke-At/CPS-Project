@@ -1,6 +1,11 @@
-﻿/*
- * ultrasonic.h
- *
- * Created: 07/12/2026 23.37.27
- *  Author: Käyttäjä
- */ 
+﻿
+#ifndef ULTRASONIC_H
+#define ULTRASONIC_H
+
+#include <stdint.h>
+
+void Ultrasonic_Init(void);
+
+uint16_t Ultrasonic_ReadDistanceCm(void);
+
+#endif

@@ -20,13 +20,13 @@
     <OverrideVtor>false</OverrideVtor>
     <CacheFlash>true</CacheFlash>
     <ProgFlashFromRam>true</ProgFlashFromRam>
-    <RamSnippetAddress />
+    <RamSnippetAddress>0x20000000</RamSnippetAddress>
     <UncachedRange />
     <preserveEEPROM>true</preserveEEPROM>
-    <OverrideVtorValue />
+    <OverrideVtorValue>exception_table</OverrideVtorValue>
     <BootSegment>2</BootSegment>
     <ResetRule>0</ResetRule>
-    <eraseonlaunchrule>0</eraseonlaunchrule>
+    <eraseonlaunchrule>1</eraseonlaunchrule>
     <EraseKey />
     <AsfFrameworkConfig>
       <framework-data xmlns="">
@@ -40,6 +40,20 @@
   </dependencies>
 </framework-data>
     </AsfFrameworkConfig>
+    <avrtool>com.atmel.avrdbg.tool.medbg</avrtool>
+    <avrtoolserialnumber>ATML2523052700014085</avrtoolserialnumber>
+    <avrdeviceexpectedsignature>0x1E9516</avrdeviceexpectedsignature>
+    <com_atmel_avrdbg_tool_medbg>
+      <ToolOptions>
+        <InterfaceProperties>
+        </InterfaceProperties>
+        <InterfaceName>debugWIRE</InterfaceName>
+      </ToolOptions>
+      <ToolType>com.atmel.avrdbg.tool.medbg</ToolType>
+      <ToolNumber>ATML2523052700014085</ToolNumber>
+      <ToolName>mEDBG</ToolName>
+    </com_atmel_avrdbg_tool_medbg>
+    <avrtoolinterface>debugWIRE</avrtoolinterface>
   </PropertyGroup>
   <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
     <ToolchainSettings>
@@ -120,9 +134,62 @@
     </ToolchainSettings>
   </PropertyGroup>
   <ItemGroup>
+    <Compile Include="GPIO\gpio.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="GPIO\gpio.h">
+      <SubType>compile</SubType>
+    </Compile>
     <Compile Include="main.c">
       <SubType>compile</SubType>
     </Compile>
+    <Compile Include="PARKING\parking.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="PARKING\parking.h">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="RFID\rfid.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="RFID\rfid.h">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="SERVO\servo.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="SERVO\servo.h">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="SPI\rc522.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="SPI\rc522.h">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="SPI\spi.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="SPI\spi.h">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="test1.h">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="ULTRASONIC\ultrasonic.c">
+      <SubType>compile</SubType>
+    </Compile>
+    <Compile Include="ULTRASONIC\ultrasonic.h">
+      <SubType>compile</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <Folder Include="GPIO" />
+    <Folder Include="SPI" />
+    <Folder Include="PARKING" />
+    <Folder Include="RFID" />
+    <Folder Include="SERVO" />
+    <Folder Include="ULTRASONIC\" />
   </ItemGroup>
   <Import Project="$(AVRSTUDIO_EXE_PATH)\\Vs\\Compiler.targets" />
 </Project>

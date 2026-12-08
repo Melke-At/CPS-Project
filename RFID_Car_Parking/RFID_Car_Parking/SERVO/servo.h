@@ -1,6 +1,10 @@
-﻿/*
- * servo.h
- *
- * Created: 07/12/2026 23.27.22
- *  Author: Käyttäjä
- */ 
+﻿
+#ifndef SERVO_H
+#define SERVO_H
+
+#include <stdint.h>
+
+void Servo_Init(void);
+void Servo_SetAngle(uint8_t angle);
+
+#endif

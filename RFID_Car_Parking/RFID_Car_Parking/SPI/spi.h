@@ -1,6 +1,2 @@
-﻿/*
- * spi.h
- *
- * Created: 07/12/2026 23.34.01
- *  Author: Käyttäjä
- */ 
+﻿void spi_master_init(void);
+char spi_master_tranceiver(char data);
