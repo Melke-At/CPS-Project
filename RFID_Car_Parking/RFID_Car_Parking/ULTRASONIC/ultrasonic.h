@@ -1,0 +1,11 @@
+﻿
+#ifndef ULTRASONIC_H
+#define ULTRASONIC_H
+
+#include <stdint.h>
+
+void Ultrasonic_Init(void);
+
+uint16_t Ultrasonic_ReadDistanceCm(void);
+
+#endif
