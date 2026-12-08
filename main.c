@@ -1,32 +1,29 @@
-
-#include <avr/io.h>
 #define F_CPU 16000000UL
 #include <util/delay.h>
-#include "gpio_macros.h"
-#define LED_MASK 0x3C
+#include <avr/io.h>
+#include "lcd.h"
+#include "led_initial.c"
+
 
 int main(void)
 {
-	DDRD = LED_MASK;		
-	
-		uint8_t a = 0b1100;
-		uint8_t b = 0b1010;
+	I2C_Init();
+	LCD_Init();
+
+	uint16_t counter = 0;
+
+	char buffer[16];
+
+	LCD_SetCursor(0, 0);
+	LCD_String("Parking spots:");
+
 	while (1)
 	{
-		show_nibble(a & b);
-		_delay_ms(2000);
-		
-		show_nibble(a | b);
-		_delay_ms(2000);
-		
-		show_nibble(a ^ b);
-		_delay_ms(2000);
-	
-		
-	
+		LCD_SetCursor(0, 1);
+		sprintf(buffer, "%u     ", counter);
+		LCD_String(buffer);
+		counter++;
+		_delay_ms(1000);
 	}
 }
-void show_nibble(uint8_t v)
-{
-	PORTD = (PORTD & ~LED_MASK) | ((v & 0x0F) << 2);
-}
+
